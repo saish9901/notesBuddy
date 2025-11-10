@@ -6,7 +6,6 @@
 - Repository ready to be created
 
 ---
-
 ## 📝 Step-by-Step Guide to Push to GitHub
 
 ### **Step 1: Create a New Repository on GitHub**
